@@ -1,0 +1,1 @@
+docker run --rm -it --user root -e LANG=C.UTF-8 --entrypoint bash -v "${PWD}:/app" -w /app oslab-ubuntu -c "apt-get update -qq && apt-get install -y -qq whiptail >/dev/null 2>&1; bash bank_ui.sh"
